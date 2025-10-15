@@ -1,0 +1,56 @@
+body{
+
+background-color: bisque;
+  font-family: "Coral Pixels", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  
+
+
+}
+h1{
+
+ font-family: "Nabla", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: 100px;
+  font-style: normal;
+  font-variation-settings:
+    "EDPT" 100,
+    "EHLT" 12;
+}
+
+p{
+
+font-size: 18px;
+line-height: 30px;
+
+}
+.container{
+
+ background-color: cyan;
+    height: 50vh;
+    position: relative;
+
+
+
+}
+.child{
+
+background-color: rgb(231, 205, 219);
+height: 20%;
+width: 80%;
+position: absolute;
+left: 50%;
+transform: translate(-50%, -50%);
+}
+
+.gif{
+
+position: absolute;
+top: 120%;
+left: 10%;
+
+
+}
